@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BMCS 2173 Graphics Programming 复习资料入口">
+  <title>Graphics Programming｜复习资料</title>
+  <style>
+    :root{color-scheme:light;--ink:#17263b;--muted:#586a80;--blue:#245aa2;--line:#d8e2ef;--bg:#f3f6fb;--card:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Segoe UI","Microsoft YaHei",Arial,sans-serif}
+    header{background:linear-gradient(125deg,#10294c,#2865ae);color:#fff;padding:62px 22px 54px}
+    .hero{max-width:940px;margin:auto}
+    .eyebrow{font-size:13px;letter-spacing:.12em;color:#d6e6ff}
+    h1{font-size:clamp(32px,5vw,48px);line-height:1.2;margin:12px 0}
+    header p{max-width:720px;margin:0;color:#e2edff}
+    main{max-width:940px;margin:28px auto;padding:0 18px 40px}
+    .intro{margin:0 0 18px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 3px 14px #2039580b;transition:transform .15s ease,box-shadow .15s ease}
+    .card:hover{transform:translateY(-2px);box-shadow:0 8px 22px #20395816}
+    .number{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:700}
+    h2{font-size:20px;line-height:1.4;margin:6px 0}
+    .file{font:13px/1.5 Consolas,"Microsoft YaHei",monospace;color:var(--muted);overflow-wrap:anywhere}
+    .card p{color:var(--muted);margin:12px 0 18px}
+    .open{display:inline-block;align-self:flex-start;margin-top:auto;background:var(--blue);border-radius:7px;padding:8px 14px;color:#fff;text-decoration:none;font-weight:600}
+    .open:hover{background:#173f78}
+    .note{background:#eaf1fa;border-radius:9px;color:#394e68;padding:14px 17px;margin-top:18px;font-size:14px}
+    footer{text-align:center;color:var(--muted);font-size:13px;padding:0 15px 28px}
+    @media(max-width:650px){header{padding:44px 20px 38px}.grid{grid-template-columns:1fr}.card{padding:19px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <div class="eyebrow">BMCS 2173 · GRAPHICS PROGRAMMING</div>
+      <h1>图形学复习资料</h1>
+      <p>课程复习笔记、考点预测和图示练习集中入口。建议先看系统笔记，再用提纲和图示清单检查掌握情况。</p>
+    </div>
+  </header>
+  <main>
+    <p class="intro">选择要打开的资料：</p>
+    <section class="grid" aria-label="复习资料列表">
+      <article class="card">
+        <div class="number">01 · English</div>
+        <h2>85-Point Study Guide</h2>
+        <div class="file">Graphics_85-Point_Study_Guide.html</div>
+        <p>Full English guide with chapter notes, worked examples, common mistakes, and a self-test with answers.</p>
+        <a class="open" href="./Graphics_85-Point_Study_Guide.html">打开英文系统笔记</a>
+      </article>
+      <article class="card">
+        <div class="number">02 · 中文系统复习</div>
+        <h2>85 分冲刺系统笔记</h2>
+        <div class="file">Graphics_85分冲刺系统笔记.html</div>
+        <p>按十章整理的系统复习内容，含概念、公式、例题、易错点和综合自测答案。</p>
+        <a class="open" href="./Graphics_85分冲刺系统笔记.html">打开中文系统笔记</a>
+      </article>
+      <article class="card">
+        <div class="number">03 · 图示练习</div>
+        <h2>考前必记图示清单</h2>
+        <div class="file">考前必记图示清单.html</div>
+        <p>集中练习流水线、图元连接、变换、投影、纹理、光照、曲线和阴影示意图。</p>
+        <a class="open" href="./考前必记图示清单.html">打开图示清单</a>
+      </article>
+      <article class="card">
+        <div class="number">04 · Chapter Review</div>
+        <h2>分章复习与考点预测</h2>
+        <div class="file">图形学_分章复习与考点预测.html</div>
+        <p>双语分章提纲，概览每章重点并给出相对复习优先级和考点预测。</p>
+        <a class="open" href="./图形学_分章复习与考点预测.html">打开分章提纲</a>
+      </article>
+    </section>
+    <div class="note"><b>使用提示：</b>把 index.html 和这四个 HTML 文件放在同一个目录上传，页面使用相对链接，可用于 GitHub Pages。请保留文件名，避免链接失效。</div>
+  </main>
+  <footer>Graphics Programming · BMCS 2173</footer>
+</body>
+</html>
